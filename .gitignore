@@ -1,2 +1,31 @@
+# Node / Backend
+node_modules/
+npm-debug.log*
+yarn.lock
+package-lock.json
+
+# Frontend
+inventario-frontend/node_modules/
+inventario-frontend/dist/
+
+# Datos/Archivos subidos en producción
+uploads/
+
+# Entornos (¡no subir secretos!)
 .env
-node_modules
+inventario-frontend/.env
+
+# PM2 y logs
+*.log
+.pm2/
+*.pid
+pids/
+logs/
+
+# Backups y montajes
+/mnt/backup_usb/
+/var/log/backup_inventario.log
+
+# SO y varios
+.DS_Store
+Thumbs.db
