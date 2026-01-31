@@ -21,7 +21,7 @@ inventario-frontend/.env
 *.pid
 pids/
 logs/
-
+dist/
 # Backups y montajes
 /mnt/backup_usb/
 /var/log/backup_inventario.log
