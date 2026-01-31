@@ -82,7 +82,7 @@ exports.forgotPassword = async (req, res) => {
         await usuario.save({ validate: false }); 
 
         // IMPORTANTE: La URL debe apuntar al frontend, no al backend.
-        const resetUrl = `http://192.168.100.241/reset-password/${resetToken}`;
+        const resetUrl = `http://192.168.2.60/reset-password/${resetToken}`;
         const emailHtml = `<h1>Solicitud de Reseteo de Contraseña</h1><p>Hola ${usuario.nombre_usuario},</p><p>Para resetear tu contraseña, por favor haz clic en el siguiente enlace:</p><a href="${resetUrl}" target="_blank">Resetear mi Contraseña</a><p>Este enlace expirará en 15 minutos.</p>`;
 
         await sendEmail({
